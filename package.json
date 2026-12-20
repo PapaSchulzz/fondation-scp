@@ -1,0 +1,13 @@
+{
+  "name": "fondation-scp-dossiers-rp",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Dossiers RP de la Fondation SCP avec joueurs en ligne du serveur Gmod",
+  "dependencies": {
+    "gamedig": "^5.3.3"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
